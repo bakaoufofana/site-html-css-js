@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- Indique au navigateur qu'il s'agit d'un document HTML5 -->
+<html lang="fr">
+<!-- La page est en français -->
+
+<head>
+    <!-- Informations invisibles pour l'utilisateur -->
+    <meta charset="UTF-8">
+    <!-- Permet d'utiliser les caractères spéciaux (é, è, à, etc.) -->
+    <title>Mon site</title>
+    <!-- Titre affiché dans l'onglet du navigateur -->
+     <link rel="stylesheet" href="style.css">
+ 
+</head>
+
+     
+
+
+<body>
+<!-- Tout ce qui est visible par l'utilisateur est dans body -->
+
+<header>
+    <!-- En-tête du site -->
+    <h1>Bakaou</h1>
+    <!-- Titre principal (un seul h1 par page) -->
+</header>
+
+<main>
+<!-- Contenu principal du site -->
+
+    <section>
+        <!-- Section de présentation -->
+        <h2>Présentation</h2>
+        <!-- Sous-titre -->
+        <p>Je débute dans le développement web.</p>
+        <!-- Paragraphe -->
+        <a href="https://www.google.com" target="_blank">Google</a>
+        <!-- Lien qui s'ouvre dans un nouvel onglet -->
+         <button id="btnBonjour">Dire bonjour</button>
+         <p id="message"></p>
+
+    </section>
+
+    <section>
+        <!-- Section des objectifs -->
+        <h2>Objectifs</h2>
+        <p>Créer des sites web professionnels.</p>
+        <img src="images/photo.jpg" alt="Ma photo">
+        <!-- Image avec description (alt obligatoire) -->
+    </section>
+
+    <!-- SECTION FORMULAIRE -->
+    <section>
+        <h2>Contact</h2>
+        <!-- Titre du formulaire -->
+
+        <form id="contactForm">
+
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom">
+
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email">
+
+    <label for="niveau">Niveau :</label>
+    <select id="niveau" name="niveau">
+        <option value="">-- Choisir --</option>
+        <option value="debutant">Débutant</option>
+        <option value="intermediaire">Intermédiaire</option>
+        <option value="avance">Avancé</option>
+    </select>
+
+    <!-- 🔴 LIGNE MANQUANTE (OBLIGATOIRE) -->
+    <p id="erreur" style="color:red;"></p>
+
+    <button type="submit">Envoyer</button>
+</form>
+
+        <!-- Fin du formulaire -->
+    </section>
+
+    <!-- SECTION COMPÉTENCES -->
+    <section>
+        <h2>Compétences</h2>
+
+        <table border="10">
+        <!-- Tableau pour afficher les compétences -->
+
+            <thead>
+                <!-- En-tête du tableau -->
+                <tr>
+                    <th>Langage</th>
+                    <th>Niveau</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <!-- Corps du tableau -->
+                <tr>
+                    <td>HTML</td>
+                    <td>Débutant</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Débutant</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Débutant</td>
+                </tr>
+                <tr>
+                    <td>Python</td>
+                    <td>Débutant</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </section>
+
+</main>
+<!-- Fin du contenu principal -->
+
+<footer>
+    <!-- Pied de page -->
+    <p>© 2026</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
